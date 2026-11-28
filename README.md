@@ -1,6 +1,6 @@
 # awesome-mysql with stars
 
-A curated list of awesome MySQL free and opensource software, libraries and resources. [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,840 | 🐛 103 | 📅 2026-09-02
+A curated list of awesome MySQL free and opensource software, libraries and resources. [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,272 | 🐛 103 | 📅 2026-09-02
 
 This list accepts and encourages pull requests. See [CONTRIBUTING](https://github.com/shlomi-noach/awesome-mysql/blob/master/CONTRIBUTING.md)
 
@@ -36,14 +36,14 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *Performance, structure & data analysis tools*
 
-* [Prometheus](https://github.com/prometheus/prometheus) ⭐ 67,926 | 🐛 1,178 | 🌐 Go | 📅 2026-11-27/[mysqld\_exporter](https://github.com/prometheus/mysqld_exporter) ⭐ 2,473 | 🐛 141 | 🌐 Go | 📅 2026-11-17 - Time series database for real-time monitoring and alerting.
-* [MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) ⭐ 9,475 | 🐛 31 | 🌐 Perl | 📅 2026-11-24 - A script that allows you to review a MySQL installation quickly and make adjustments to increase performance and stability.
+* [Prometheus](https://github.com/prometheus/prometheus) ⭐ 67,931 | 🐛 1,184 | 🌐 Go | 📅 2026-11-28/[mysqld\_exporter](https://github.com/prometheus/mysqld_exporter) ⭐ 2,473 | 🐛 140 | 🌐 Go | 📅 2026-11-28 - Time series database for real-time monitoring and alerting.
+* [MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) ⭐ 9,476 | 🐛 31 | 🌐 Perl | 📅 2026-11-24 - A script that allows you to review a MySQL installation quickly and make adjustments to increase performance and stability.
 * [innodb-ruby](https://github.com/jeremycole/innodb_ruby) ⭐ 1,793 | 🐛 21 | 🌐 Ruby | 📅 2026-04-28 - A parser for InnoDB file formats, in Ruby.
 * [sql-tap](https://github.com/mickamy/sql-tap) ⭐ 1,597 | 🐛 2 | 🌐 Go | 📅 2026-11-24 - Real-time SQL traffic viewer.
 * [Anemometer](https://github.com/box/Anemometer) ⭐ 1,390 | 🐛 60 | 🌐 JavaScript | 📅 2021-12-08 - Box SQL slow query monitor.
 * [Dolphie](https://github.com/charles-001/dolphie) ⭐ 1,211 | 🐛 1 | 🌐 Python | 📅 2026-09-15 - a modern terminal tool for real-time analytics into MySQL/MariaDB & ProxySQL
 * [innotop](https://github.com/innotop/innotop) ⭐ 801 | 🐛 27 | 🌐 Perl | 📅 2026-05-22 - a 'top' clone for MySQL with many features and flexibility.
-* [pstop](https://github.com/sjmudd/ps-top) ⭐ 211 | 🐛 3 | 🌐 Go | 📅 2026-11-26 - a top-like program for MySQL, collecting, aggregating and displaying information from performance\_schema.
+* [pstop](https://github.com/sjmudd/ps-top) ⭐ 211 | 🐛 0 | 🌐 Go | 📅 2026-11-28 - a top-like program for MySQL, collecting, aggregating and displaying information from performance\_schema.
 * [mysql-statsd](https://github.com/db-art/mysql-statsd) ⭐ 101 | 🐛 6 | 🌐 Python | 📅 2021-04-20 - A Python daemon to collect information from MySQL and send it via StatsD to Graphite.
 * [MySQL Explain Analyzer](https://github.com/Preetam/explain-analyzer) ⭐ 98 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-02 - A web-based analyzer of `EXPLAIN FORMAT=JSON` output, providing comments, scalability analysis and permalinks for saved samples.
 * [ReliaDB EXPLAIN Analyzer](https://github.com/Mughees52/mysql-explain-analyzer) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-14 - a browser-based MySQL and MariaDB EXPLAIN visualizer with issue detection, index recommendations, and query rewrites. 100% client-side.
@@ -53,10 +53,10 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *Backup/restore/recovery tools*
 
-* [Dumpling](https://github.com/pingcap/tidb/tree/master/dumpling) ⭐ 40,782 | 🐛 7,885 | 🌐 Go | 📅 2026-11-27 - Logical, parallel backup/dumper tool for MySQL/TiDB written in GoLang - support csv format output and integrated as library
-* [Databasus](https://github.com/databasus/databasus) ⭐ 9,348 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-26 - tool for scheduled MySQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
-* [MyDumper](https://github.com/mydumper/mydumper) ⭐ 3,258 | 🐛 52 | 🌐 C | 📅 2026-11-27 - Logical, parallel backup/dumper tool for MySQL
-* [Portabase](https://github.com/Portabase/portabase) ⭐ 1,938 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-26 - Agent-based platform for MySQL backups and restores with decentralized execution and centralized orchestration.
+* [Dumpling](https://github.com/pingcap/tidb/tree/master/dumpling) ⭐ 40,784 | 🐛 7,888 | 🌐 Go | 📅 2026-11-28 - Logical, parallel backup/dumper tool for MySQL/TiDB written in GoLang - support csv format output and integrated as library
+* [Databasus](https://github.com/databasus/databasus) ⭐ 9,351 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-26 - tool for scheduled MySQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
+* [MyDumper](https://github.com/mydumper/mydumper) ⭐ 3,258 | 🐛 52 | 🌐 C | 📅 2026-11-28 - Logical, parallel backup/dumper tool for MySQL
+* [Portabase](https://github.com/Portabase/portabase) ⭐ 1,941 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-26 - Agent-based platform for MySQL backups and restores with decentralized execution and centralized orchestration.
 * [Percona Xtrabackup](https://github.com/percona/percona-xtrabackup) ⭐ 1,564 | 🐛 32 | 🌐 C++ | 📅 2026-11-25 - an open-source hot backup utility for MySQL - based servers that doesn’t lock your database during the backup.
 
 ## Benchmarking
@@ -64,18 +64,18 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 *Tools to stress your servers*
 
 * [Sysbench](https://github.com/akopytov/sysbench) ⭐ 6,818 | 🐛 218 | 🌐 C | 📅 2025-03-09 - a modular, cross-platform and multi-threaded benchmark tool.
-* [HammerDB](https://github.com/TPC-Council/HammerDB) ⭐ 799 | 🐛 20 | 🌐 Tcl | 📅 2026-11-09 - An open-source database benchmark for MySQL/MariaDB and other open source and commercial databases.
+* [HammerDB](https://github.com/TPC-Council/HammerDB) ⭐ 800 | 🐛 20 | 🌐 Tcl | 📅 2026-11-09 - An open-source database benchmark for MySQL/MariaDB and other open source and commercial databases.
 * [TPCC-MySQL](https://github.com/Percona-Lab/tpcc-mysql) ⚠️ Archived (archived) - A port of the popular [TPCC](http://www.tpc.org/tpcc/) benchmark for MySQL.
 * [go-tpc](https://github.com/pingcap/go-tpc) ⭐ 215 | 🐛 27 | 🌐 Go | 📅 2026-11-21 - A golang port of [TPCC](http://www.tpc.org/tpcc/) and [TPCH](http://www.tpc.org/tpch/) benchmark for MySQL.
 * [iibench-mysql](https://github.com/tmcallaghan/iibench-mysql) ⭐ 47 | 🐛 3 | 🌐 Java | 📅 2017-12-04 - Java based version of the Index Insertion Benchmark for MySQL/Percona/MariaDB.
 
 ## Binlog-Replication
 
-* [OLake](https://github.com/datazip-inc/olake-go) ⭐ 2,377 | 🐛 250 | 🌐 Go | 📅 2026-11-27 - Binlog-based CDC and full-load replication from MySQL to Apache Iceberg or Parquet, without Kafka or Spark
+* [OLake](https://github.com/datazip-inc/olake-go) ⭐ 2,389 | 🐛 255 | 🌐 Go | 📅 2026-11-28 - Binlog-based CDC and full-load replication from MySQL to Apache Iceberg or Parquet, without Kafka or Spark
 * [Kingbus](https://github.com/flike/kingbus) ⭐ 891 | 🐛 12 | 🌐 Go | 📅 2021-03-11 - A distributed MySQL binlog storage system built on Raft
 * [DM](https://github.com/pingcap/tiflow) ⭐ 465 | 🐛 1,025 | 🌐 Go | 📅 2026-11-26 - A High-Availability data migration platform which supports migrating data from MySQL/MariaDB to TiDB and merging shard tables
 * [mysql-ripple](https://github.com/google/mysql-ripple) ⚠️ Archived (archived) - Ripple, a server that can serve as a middleman in MySQL replication
-* [dbtrail](https://github.com/dbtrail/dbtrail) ⭐ 76 | 🐛 22 | 🌐 Go | 📅 2026-11-27 - Analytical replica of MySQL: keeps tables as Parquet files fed from the binlog, queried with DuckDB
+* [dbtrail](https://github.com/dbtrail/dbtrail) ⭐ 76 | 🐛 19 | 🌐 Go | 📅 2026-11-28 - Analytical replica of MySQL: keeps tables as Parquet files fed from the binlog, queried with DuckDB
 
 ## ChatOps
 
@@ -93,8 +93,8 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *MySQL connectors for various programming languages*
 
-* [node-mysql](https://github.com/mysqljs/mysql) ⭐ 18,612 | 🐛 178 | 🌐 JavaScript | 📅 2024-06-25 - A pure Nodejs Javascript client implementing the MySQL protocol.
-* [go-sql-driver](https://github.com/go-sql-driver/mysql) ⭐ 15,297 | 🐛 58 | 🌐 Go | 📅 2026-11-27 - a lightweight and fast MySQL-Driver for Go's (golang) database/sql package.
+* [node-mysql](https://github.com/mysqljs/mysql) ⭐ 18,611 | 🐛 178 | 🌐 JavaScript | 📅 2024-06-25 - A pure Nodejs Javascript client implementing the MySQL protocol.
+* [go-sql-driver](https://github.com/go-sql-driver/mysql) ⭐ 15,296 | 🐛 58 | 🌐 Go | 📅 2026-11-27 - a lightweight and fast MySQL-Driver for Go's (golang) database/sql package.
 * [PyMySQL](https://github.com/PyMySQL/PyMySQL) ⭐ 7,856 | 🐛 25 | 🌐 Python | 📅 2026-11-09 - MySQL database connector for Python.
 * [mysqlclient-python](https://github.com/PyMySQL/mysqlclient) ⭐ 2,544 | 🐛 4 | 🌐 Python | 📅 2026-11-18 - MySQL database connector for Python.
 * [Ruby Mysql2 gem](https://github.com/brianmario/mysql2) ⭐ 2,272 | 🐛 76 | 🌐 Ruby | 📅 2026-10-21 - MySQL driver for Ruby and Rails projects.
@@ -118,18 +118,18 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *MySQL deployment tools*
 
-* [MariaDB4j](https://github.com/MariaDB4j/MariaDB4j) ⭐ 901 | 🐛 6 | 🌐 Java | 📅 2026-11-01 - A Java launcher to run MariaDB without installation or external dependencies.
-* [dbdeployer](https://github.com/ProxySQL/dbdeployer) ⭐ 50 | 🐛 11 | 🌐 Go | 📅 2026-11-27 - A tool that installs one or more MySQL servers within seconds, easily, securely, and with full control.
+* [MariaDB4j](https://github.com/MariaDB4j/MariaDB4j) ⭐ 901 | 🐛 5 | 🌐 Java | 📅 2026-11-01 - A Java launcher to run MariaDB without installation or external dependencies.
+* [dbdeployer](https://github.com/ProxySQL/dbdeployer) ⭐ 51 | 🐛 12 | 🌐 Go | 📅 2026-11-27 - A tool that installs one or more MySQL servers within seconds, easily, securely, and with full control.
 
 ## Development
 
 *Tools to support MySQL-related development*
 
 * [Flywaydb](https://github.com/flyway/flyway) ⭐ 10,223 | 🐛 266 | 🌐 Java | 📅 2026-11-19 - Database migrations; Evolve your database schema easily and reliably across all your instances
-* [Liquibase](https://github.com/liquibase/liquibase) ⭐ 5,647 | 🐛 265 | 🌐 Java | 📅 2026-11-27 - Source control for your database
+* [Liquibase](https://github.com/liquibase/liquibase) ⭐ 5,651 | 🐛 265 | 🌐 Java | 📅 2026-11-28 - Source control for your database
 * [Test database](https://github.com/datacharmer/test_db) ⭐ 4,457 | 🐛 2 | 🌐 PLpgSQL | 📅 2026-11-27 - A sample MySQL database with an integrated test suite, used to test applications and servers
-* [SQLE](https://github.com/actiontech/sqle/blob/main/README_en.md) ⭐ 1,503 | 🐛 201 | 🌐 Go | 📅 2026-11-27 - SQLE is a SQL audit platform for DBA or developer
-* [Skeema](https://github.com/skeema/skeema) ⭐ 1,382 | 🐛 15 | 🌐 Go | 📅 2026-11-26 - Declarative pure-SQL schema management system for MySQL and MariaDB, with support for sharding and external online schema change tools
+* [SQLE](https://github.com/actiontech/sqle/blob/main/README_en.md) ⭐ 1,502 | 🐛 201 | 🌐 Go | 📅 2026-11-27 - SQLE is a SQL audit platform for DBA or developer
+* [Skeema](https://github.com/skeema/skeema) ⭐ 1,382 | 🐛 15 | 🌐 Go | 📅 2026-11-27 - Declarative pure-SQL schema management system for MySQL and MariaDB, with support for sharding and external online schema change tools
 * [Shift](https://github.com/square/shift) ⭐ 738 | 🐛 29 | 🌐 Ruby | 📅 2026-09-08 - An application that helps you run schema migrations on MySQL databases
 * [dbsafe](https://github.com/nethalo/dbsafe) ⭐ 15 | 🐛 1 | 🌐 Go | 📅 2026-07-16 - Pre-execution safety analysis for MySQL DDL/DML operations
 * [cover\_me](https://github.com/verizonconnect/cover_me) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-09-30 - code coverage tool for mysql stored procedures and functions
@@ -138,20 +138,20 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *GUI frontends & applications*
 
-* [DBeaver](https://github.com/dbeaver/dbeaver/) ⭐ 52,556 | 🐛 3,334 | 🌐 Java | 📅 2026-11-27 - A cross-platform SQL and NoSQL database client.
-* [ILLA Cloud](https://github.com/illacloud/illa-builder) ⭐ 12,369 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-23 - Low-code internal tool builder integrated with Mysql, can be used as GUI for Mysql.
-* [mycli](https://github.com/dbcli/mycli) ⭐ 12,005 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
-* [phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin) ⭐ 7,981 | 🐛 978 | 🌐 PHP | 📅 2026-11-27 - a free software tool written in PHP, intended to handle the administration of MySQL over the Web.
-* [Adminer](https://github.com/vrana/adminer/) ⭐ 7,970 | 🐛 1 | 🌐 PHP | 📅 2026-11-26 - Database management in a single PHP file.
-* [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) ⭐ 7,565 | 🐛 193 | 🌐 Objective-C | 📅 2026-11-23 - a Mac database management application for working with MySQL databases.
-* [TablePro](https://github.com/TableProApp/TablePro) ⭐ 6,549 | 🐛 73 | 🌐 Swift | 📅 2026-11-27 - Native macOS client for MySQL and many other databases with inline editing, SSH tunneling, and AI assistant. Free and open-source.
-* [HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) ⭐ 6,343 | 🐛 266 | 🌐 Pascal | 📅 2026-11-27 - MySQL GUI frontend for Windows.
+* [DBeaver](https://github.com/dbeaver/dbeaver/) ⭐ 52,563 | 🐛 3,340 | 🌐 Java | 📅 2026-11-28 - A cross-platform SQL and NoSQL database client.
+* [ILLA Cloud](https://github.com/illacloud/illa-builder) ⭐ 12,368 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-23 - Low-code internal tool builder integrated with Mysql, can be used as GUI for Mysql.
+* [mycli](https://github.com/dbcli/mycli) ⭐ 12,005 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
+* [phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin) ⭐ 7,981 | 🐛 982 | 🌐 PHP | 📅 2026-11-28 - a free software tool written in PHP, intended to handle the administration of MySQL over the Web.
+* [Adminer](https://github.com/vrana/adminer/) ⭐ 7,973 | 🐛 1 | 🌐 PHP | 📅 2026-11-26 - Database management in a single PHP file.
+* [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) ⭐ 7,564 | 🐛 193 | 🌐 Objective-C | 📅 2026-11-23 - a Mac database management application for working with MySQL databases.
+* [TablePro](https://github.com/TableProApp/TablePro) ⭐ 6,555 | 🐛 67 | 🌐 Swift | 📅 2026-11-28 - Native macOS client for MySQL and many other databases with inline editing, SSH tunneling, and AI assistant. Free and open-source.
+* [HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) ⭐ 6,343 | 🐛 266 | 🌐 Pascal | 📅 2026-11-28 - MySQL GUI frontend for Windows.
 * [OmniDB: Web tool for database management](https://github.com/OmniDB/OmniDB) ⭐ 3,277 | 🐛 330 | 🌐 JavaScript | 📅 2023-02-01
-* [pspg](https://github.com/okbob/pspg) ⭐ 2,745 | 🐛 1 | 🌐 C | 📅 2026-11-24 - provides a pager with enhanced visualization and navigation for tabular data. Originally implemented for PostgreSQL, but also supports MySQL.
+* [pspg](https://github.com/okbob/pspg) ⭐ 2,745 | 🐛 1 | 🌐 C | 📅 2026-11-28 - provides a pager with enhanced visualization and navigation for tabular data. Originally implemented for PostgreSQL, but also supports MySQL.
 * [SQLyog Community edition](https://github.com/webyog/sqlyog-community) ⭐ 2,344 | 🐛 698 | 🌐 C++ | 📅 2026-08-25 - SQLyog Community edition. For Windows, works fine under wine in Mac and Linux
-* [LibreDB Studio](https://github.com/libredb/libredb-studio) ⭐ 1,373 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-27 - Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
-* [Percona Monitoring and Management](https://github.com/percona/pmm) ⭐ 1,142 | 🐛 233 | 🌐 Go | 📅 2026-11-27 - An open-source platform for managing and monitoring MySQL performance.
-* [MySQL Workbench](https://github.com/mysql/mysql-workbench) ⭐ 1,005 | 🐛 3 | 🌐 C++ | 📅 2026-04-23 - provides DBAs and developers an integrated tools environment for database design & modeling; SQL devleopment; database administration.
+* [LibreDB Studio](https://github.com/libredb/libredb-studio) ⭐ 1,375 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-28 - Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
+* [Percona Monitoring and Management](https://github.com/percona/pmm) ⭐ 1,143 | 🐛 233 | 🌐 Go | 📅 2026-11-27 - An open-source platform for managing and monitoring MySQL performance.
+* [MySQL Workbench](https://github.com/mysql/mysql-workbench) ⭐ 1,004 | 🐛 3 | 🌐 C++ | 📅 2026-04-23 - provides DBAs and developers an integrated tools environment for database design & modeling; SQL devleopment; database administration.
 * [StackRender](https://github.com/stackrender/stackrender) ⭐ 559 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-04 - Free and open-source database schema design and SQL migration generator for MySQL.
 * [WebDB](https://github.com/WebDB-App/app) ⭐ 330 | 🐛 25 | 🌐 TypeScript | 📅 2025-06-10 – Open Source and Efficient Database IDE. Featuring Easy server connection, Modern ERD, Intelligent data generator, AI assistant, NoSQL structure manager, Time machine and Powerful query editor
 * [squix](https://github.com/eduardofuncao/squix) ⭐ 276 | 🐛 12 | 🌐 Go | 📅 2026-11-04 - SQL command-line client with query management and interactive results.
@@ -162,7 +162,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *High availability solutions*
 
-* [replication-manager](https://github.com/signal18/replication-manager) ⭐ 747 | 🐛 251 | 🌐 Go | 📅 2026-11-27 - a high availability solution to manage MariaDB 10.x and MySQL & Percona Server 5.7 GTID replication topologies.
+* [replication-manager](https://github.com/signal18/replication-manager) ⭐ 747 | 🐛 241 | 🌐 Go | 📅 2026-11-28 - a high availability solution to manage MariaDB 10.x and MySQL & Percona Server 5.7 GTID replication topologies.
 * [Galera Cluster](https://github.com/codership/galera) ⭐ 498 | 🐛 255 | 🌐 C++ | 📅 2026-11-16 - a true Multimaster Cluster based on synchronous replication.
 * [mha4mysql-node](https://github.com/yoshinorim/mha4mysql-node) ⭐ 408 | 🐛 15 | 🌐 Perl | 📅 2020-03-12 and [mha4mysql-manager](https://github.com/yoshinorim/mha4mysql-manager) ⭐ 1,509 | 🐛 73 | 🌐 Perl | 📅 2026-11-23 (both unmaintained) - Master High Availability Manager and tools for MySQL.
 * [Orchestrator](https://github.com/ProxySQL/orchestrator) ⭐ 62 | 🐛 6 | 🌐 Go | 📅 2026-11-20 - MySQL replication topology management and High Availability solution.
@@ -178,7 +178,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *Proxies to MySQL*
 
-* [ProxySQL](https://github.com/sysown/proxysql) ⭐ 6,964 | 🐛 1,208 | 🌐 C++ | 📅 2026-11-27 - High performance proxy for MySQL.
+* [ProxySQL](https://github.com/sysown/proxysql) ⭐ 6,965 | 🐛 1,207 | 🌐 C++ | 📅 2026-11-28 - High performance proxy for MySQL.
 * [MySQL Router](https://dev.mysql.com/doc/mysql-router/en/) - MySQL Router is part of InnoDB cluster, and is a lightweight middleware that provides transparent routing between your application and back-end MySQL Servers.
 
 ## Replication
@@ -198,7 +198,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *Tools that prevents leaking of sensitive data from database (encryption, masking and tokenization, honey-pots, etc)*
 
-* [Acra](https://github.com/cossacklabs/acra) ⭐ 1,502 | 🐛 30 | 🌐 Go | 📅 2026-04-23 - SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system.
+* [Acra](https://github.com/cossacklabs/acra) ⭐ 1,501 | 🐛 30 | 🌐 Go | 📅 2026-04-23 - SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system.
 * [myanon](https://github.com/ppomes/myanon) ⭐ 137 | 🐛 2 | 🌐 C | 📅 2026-11-27 - Streaming anonymizer for MySQL dump files, reading mysqldump output from stdin and writing anonymized data to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.
 * [myldapsync](https://github.com/6eh01der/myldapsync) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-20 - Synchronize MySQL or MariaDB users with users in an LDAP directory.
 
@@ -206,17 +206,17 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *MySQL server flavors*
 
-* [TiDB](https://github.com/pingcap/tidb) ⭐ 40,782 | 🐛 7,885 | 🌐 Go | 📅 2026-11-27 - A distributed HTAP database compatible with the MySQL protocol.
+* [TiDB](https://github.com/pingcap/tidb) ⭐ 40,784 | 🐛 7,888 | 🌐 Go | 📅 2026-11-28 - A distributed HTAP database compatible with the MySQL protocol.
 * [MySQL Server & MySQL Cluster](https://github.com/mysql/mysql-server) ⭐ 12,533 | 🐛 151 | 🌐 C++ | 📅 2026-11-26 - Official Oracle's MySQL server & MySQL Cluster distribution.
-* [MariaDB](https://github.com/MariaDB/server) ⭐ 8,669 | 🐛 658 | 🌐 C++ | 📅 2026-11-27 - Community developed fork of MySQL server.
-* [Percona Server](https://github.com/percona/percona-server) ⭐ 1,284 | 🐛 89 | 🌐 C++ | 📅 2026-11-27 - An enhanced, drop-in MySQL replacement.
+* [MariaDB](https://github.com/MariaDB/server) ⭐ 8,665 | 🐛 665 | 🌐 C++ | 📅 2026-11-28 - Community developed fork of MySQL server.
+* [Percona Server](https://github.com/percona/percona-server) ⭐ 1,284 | 🐛 90 | 🌐 C++ | 📅 2026-11-27 - An enhanced, drop-in MySQL replacement.
 * [MyVector](https://github.com/askdba/myvector) ⭐ 31 | 🐛 16 | 🌐 C++ | 📅 2026-11-27 - Native vector search plugin for MySQL, shipped as a server plugin.
 
 ## Sharding
 
 *Sharding solutions/frameworks*
 
-* [Vitess](https://github.com/vitessio/vitess) ⭐ 21,435 | 🐛 1,176 | 🌐 Go | 📅 2026-11-27 - vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
+* [Vitess](https://github.com/vitessio/vitess) ⭐ 21,437 | 🐛 1,174 | 🌐 Go | 📅 2026-11-28 - vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
 * [Jetpants](https://github.com/tumblr/jetpants) ⭐ 1,126 | 🐛 3 | 🌐 Ruby | 📅 2017-06-15 - An automation suite for managing large range sharding clusters, by Tumblr.
 
 ## Toolkits
@@ -225,8 +225,8 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 * [sqlaxe](https://github.com/djberube/sqlaxe) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-08-17 - CLI tool for searching, filtering, formatting, and splitting SQL files.
 
-- [gh-ost](https://github.com/github/gh-ost/) ⭐ 13,658 | 🐛 353 | 🌐 Go | 📅 2026-11-13 - GitHub's online schema migration for MySQL.
-- [go-mysql](https://github.com/go-mysql-org/go-mysql) ⭐ 4,979 | 🐛 168 | 🌐 Go | 📅 2026-11-26 - A pure go library to handle MySQL network protocol and replication.
+- [gh-ost](https://github.com/github/gh-ost/) ⭐ 13,662 | 🐛 353 | 🌐 Go | 📅 2026-11-13 - GitHub's online schema migration for MySQL.
+- [go-mysql](https://github.com/go-mysql-org/go-mysql) ⭐ 4,979 | 🐛 164 | 🌐 Go | 📅 2026-11-28 - A pure go library to handle MySQL network protocol and replication.
 - [Percona Toolkit](https://github.com/percona/percona-toolkit) ⭐ 1,569 | 🐛 41 | 🌐 Perl | 📅 2026-11-23 - a collection of advanced command-line tools to perform a variety of MySQL server and system tasks that are too difficult or complex to perform manually.
 - [UnDROP](https://github.com/twindb/undrop-for-innodb) ⚠️ Archived (archived) - a tool to recover data from dropped or corrupted InnoDB tables.
 - [MySQL Utilities](https://github.com/mysql/mysql-utilities) ⚠️ Archived (deprecated) - a collection of command-line utilities, written in Python, that are used for maintaining and administering MySQL servers, either individually, or within Replication hierarchies.
@@ -248,9 +248,9 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 Projects that are known to be non-production and yet have either traction or substance that warrants exposure.
 
-* [VillageSQL](https://github.com/villagesql/villagesql-server) ⭐ 196 | 🐛 404 | 🌐 C++ | 📅 2026-11-27 - A drop-in replacement for MySQL with extensions for the agentic AI era.
+* [VillageSQL](https://github.com/villagesql/villagesql-server) ⭐ 196 | 🐛 405 | 🌐 C++ | 📅 2026-11-28 - A drop-in replacement for MySQL with extensions for the agentic AI era.
 * [masume](https://github.com/masumedb/masume) ⭐ 109 | 🐛 0 | 🌐 Go | 📅 2026-11-10 - Keyboard-first terminal database client with AI chat and an MCP server.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
